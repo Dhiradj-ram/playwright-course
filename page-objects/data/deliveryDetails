@@ -1,0 +1,9 @@
+export const deliveryDetails = {
+    firstName: "Tester",
+    lastName: "McTester",
+    streetName: "Denemarkenstraat",
+    postcode: "1234",
+    city: "Amsterdam",
+    country: "Netherlands",
+
+}
